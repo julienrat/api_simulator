@@ -1,13 +1,13 @@
 {
-  "timestamp_local_2026": "2026-12-04 19:35:25",
-  "replay_timestamp_2023": "2023-12-04 19:35:25",
-  "Rain_mm": 15.113,
-  "SlrFD_avg": 24.3512,
-  "AirTC_1_avg": 7.7806,
-  "Tair_avg": 8.1554,
-  "VWC_50cm": 0.523,
-  "SF_diff_arbre09": null,
-  "LVDT_diff_arbre09": 5.0,
-  "cumulative_rai": 897.302,
+  "timestamp_local_2026": "2026-12-05 02:28:45",
+  "replay_timestamp_2023": "2023-12-05 02:28:45",
+  "Rain_mm": 1.445,
+  "SlrFD_avg": 52.5659,
+  "AirTC_1_avg": 7.3452,
+  "Tair_avg": 7.7239,
+  "VWC_50cm": 0.5248,
+  "SF_diff_arbre09": 0.029,
+  "LVDT_diff_arbre09": 2.0,
+  "cumulative_rai": 898.747,
   "year": 2023
 }
